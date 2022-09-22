@@ -6,7 +6,14 @@ Er was wel een probleem. Ik had alles overgenomen van een bestaand project en ha
 Ik besloot dat ik op die manier niet verder kon werken dus bekeek ik wat videos en begon dingen uit te testen. Tot mijn verbazing was hetgeen dat ik nodig had op dat moment te kunnen beginnen met een visitekaartje niet al te complex. Ik maakte kennis met de basis van de basis. Hoe ik een nieuw bestaand aan moest maken, wat de body en de header zijn. Hoe ik informatie zette in HTML en die vervolgens selecteerde in CSS om het daar vorm te geven. 
 
 Nu ik wat simpele dingen had uitgeprobeerd, begon ik eindelijk mijn visitekaartje te bouwen met wat meer zelfvertrouwen. (Te vinden onder 'Visitekaartje versie 2.1'.) 
-Eerst de container, dan de foto, mijn naam, symbolen, tekst, meer fotos, details, meer symbolen enzovoort. Uren lang heb ik achter mijn pc gezeten, dingen uitgeprobeerd en om de 30 seconden wat nieuws opgezocht en geleert. 
+Eerst de container, dan de foto, mijn naam, symbolen, tekst, meer fotos, details, meer symbolen enzovoort. Uren lang heb ik achter mijn pc gezeten en dingen uitgeprobeerd.
 
-Ik had door dat ik veel dingen waarschijnlijk op een veel functionelere manier had kunnen uitvoeren. De posities had ik het bijvoorbeeld erg moeilijk mee. Relatief? Absoluut? Oh huh wacht als ik uitzoom veranderd alles van plek?! Kortom ik kwam er ongeveer uit maar heb alles wel handmatig gepositioneerd dus mocht je het gaan meten met een liniaal (wat ik ook heb gedaan trouwens) staat het allemaal niet 100% symmetrisch. 
+Ik had door dat ik veel dingen waarschijnlijk op een veel functionelere manier had kunnen uitvoeren. De posities had ik het bijvoorbeeld erg moeilijk mee. Relatief? Absoluut? Oh huh wacht als ik uitzoom veranderd alles van plek?! Kortom ik kwam er zo ongeveer uit maar heb alles wel handmatig gepositioneerd dus mocht je het gaan meten met een liniaal (wat ik ook heb gedaan trouwens) staat het allemaal niet 100% symmetrisch. 
+
 Verder had ik nog een div fiasco, ik had die blijkbaar geselecteerd als div niet id of class. Dus elke keer als ik een nieuwe div wilde maken verdubbelde de container en zag alles er extreem misvormd uit, hier ben ik pas achter gekomen bij versie 2.2...
+
+Hier kan ik natuurlijk nog 40 andere voorbeelden bij geven maar ik denk dat mijn punt zo ongeveer duidelijk is... heel veel vallen en opstaan.
+
+Het proces vond ik heel interessant, ik verdiepte me er extreem in en was heel gemotiveerd om wat moois te maken waar ik trots zou zijn. Elke 30 seconde moest ik weer wat opzoeken wat ik niet wist maar dat betekende ook dat ik elke 30 seconden wat nieuws leerde wat dit een heel fijn werkproces maakte.
+
+
