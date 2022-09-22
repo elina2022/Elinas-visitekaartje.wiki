@@ -8,7 +8,10 @@ Ik besloot dat ik op die manier niet verder kon werken dus bekeek ik wat videos 
 Nu ik wat simpele dingen had uitgeprobeerd, begon ik eindelijk mijn visitekaartje te bouwen met wat meer zelfvertrouwen. (Te vinden onder 'Visitekaartje versie 2.1'.) 
 Eerst de container, dan de foto, mijn naam, symbolen, tekst, meer fotos, details, meer symbolen enzovoort. Uren lang heb ik achter mijn pc gezeten en dingen uitgeprobeerd.
 
-Ik had door dat ik veel dingen waarschijnlijk op een veel functionelere manier had kunnen uitvoeren. De posities had ik het bijvoorbeeld erg moeilijk mee. Relatief? Absoluut? Oh huh wacht als ik uitzoom veranderd alles van plek?! Kortom ik kwam er zo ongeveer uit maar heb alles wel handmatig gepositioneerd dus mocht je het gaan meten met een liniaal (wat ik ook heb gedaan trouwens) staat het allemaal niet 100% symmetrisch. 
+Ik had door dat ik veel dingen waarschijnlijk op een veel functionelere manier had kunnen uitvoeren. De posities had ik het bijvoorbeeld erg moeilijk mee. Relatief? Absoluut? Oh huh wacht als ik uitzoom veranderd alles van plek?! Kortom ik kwam er zo ongeveer uit maar heb alles wel handmatig gepositioneerd dus mocht je het gaan meten met een liniaal (wat ik ook heb gedaan trouwens) staat het allemaal niet 100% symmetrisch.
+
+![image](https://user-images.githubusercontent.com/112861148/191793695-071305bb-a3bc-4d73-b2db-1fa2c226071e.png)
+ 
 
 Verder had ik nog een div fiasco, ik had die blijkbaar geselecteerd als div niet id of class. Dus elke keer als ik een nieuwe div wilde maken verdubbelde de container en zag alles er extreem misvormd uit, hier ben ik pas achter gekomen bij versie 2.2...
 Hier kan ik natuurlijk nog 40 andere voorbeelden bij geven maar ik denk dat mijn punt zo ongeveer duidelijk is... heel veel vallen en opstaan.
