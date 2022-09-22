@@ -1,0 +1,1 @@
+Ik heb GitHub Desktop gebruikt om verschillende versies bij te houden waar ik op zou kunnen terugvallen mocht het nodig zijn. Verder heb ik GitHub gebruikt op mijn visitekaartje te uploaden zodat andere mensen er ook bij kunnen. De website staat nu live op https://learn.about.elina.student.fdnd.nl/ .
