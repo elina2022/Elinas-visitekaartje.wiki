@@ -1,3 +1,6 @@
-Welkom bij de Wiki van de eerste website die ik ooit heb gemaakt! Hieronder een preview van de index. Lees lekker verder :) 
+Welkom bij de Wiki van de eerste website die ik ooit heb gemaakt! Spring naar het gewenste onderwerp ↓
 
-![image](https://user-images.githubusercontent.com/112861148/191747096-801c78e6-56f2-411c-a822-95bd38d7e00b.png)
+Gedachtes op papier
+Van schets naar website
+Verbeteren
+https://github.com/elina2022/Elinas-visitekaartje/wiki/testen/
