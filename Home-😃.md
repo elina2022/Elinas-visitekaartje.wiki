@@ -8,4 +8,4 @@ Welkom bij de Wiki van de eerste website die ik ooit heb gemaakt! Navigeer naar 
 
 [Testen 🧪](https://github.com/elina2022/Elinas-visitekaartje/wiki/Testen-%F0%9F%A7%AA)
 
-[GitHub 🐈](hhttps://github.com/elina2022/Elinas-visitekaartje/wiki/GitHub-%F0%9F%90%88)
+[GitHub 🐈](https://github.com/elina2022/Elinas-visitekaartje/wiki/GitHub-%F0%9F%90%88)
