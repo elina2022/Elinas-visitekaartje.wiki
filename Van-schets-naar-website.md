@@ -18,6 +18,6 @@ De website was in principe af maar ik had nog wat ideeën voor een 'wow factor'.
 Toen ik terugkeek op wat ik had gemaakt wat ik erg blij met her resultaat en heel trots dat ik bijna al mijn ideeën had waargemaakt. Het proces vond ik heel interessant. Elke 30 seconde moest ik weer wat opzoeken wat ik niet wist maar dat betekende ook dat ik elke 30 seconden wat nieuws leerde wat dit een heel fijn werkproces maakte.
 
 
-Hier de hoofdpagina van het resultaat
+Hier de hoofdpagina van het resultaat.
 
 ![image](https://user-images.githubusercontent.com/112861148/191787030-0a9a9bad-e625-4403-a67e-d2e4967eab80.png)
