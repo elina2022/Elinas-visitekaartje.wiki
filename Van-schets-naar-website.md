@@ -16,3 +16,8 @@ Hier kan ik natuurlijk nog 40 andere voorbeelden bij geven maar ik denk dat mijn
 De website was in principe af maar ik had nog wat ideeën voor een 'wow factor'. Een knop die de tint van de pagina transformeert en een oplader die in de telefoon moet om naar het visitekaartje te gaan. Uiteindelijk heb ik voor allebei een link gemaakt die naar verschillende paginas verwezen. Ik vond dat het de perfecte finishing touches waren voor mijn website.
 
 Toen ik terugkeek op wat ik had gemaakt wat ik erg blij met her resultaat en heel trots dat ik bijna al mijn ideeën had waargemaakt. Het proces vond ik heel interessant. Elke 30 seconde moest ik weer wat opzoeken wat ik niet wist maar dat betekende ook dat ik elke 30 seconden wat nieuws leerde wat dit een heel fijn werkproces maakte.
+
+
+Hier de hoofdpagina van het resultaat
+
+![image](https://user-images.githubusercontent.com/112861148/191787030-0a9a9bad-e625-4403-a67e-d2e4967eab80.png)
